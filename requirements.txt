@@ -1,0 +1,25 @@
+python-telegram-bot==20.7
+openai==1.55.3
+pydub==0.25.1
+gTTs==2.5.4
+ffmpeg-python
+pytz
+langdetect
+requests
+
+#sudo apt install ffmpeg
+#???mkdir uploaded_images audio_responses
+#???touch request_logs.json context_logs.json image_request_logs.json conversation_logs.txt uploaded_images.json text_requests_logs.json voice_requests_logs.json image_analysis_logs.json
+#mv * /путь/к/папке/
+
+
+
+#Объяснение:
+#python-telegram-bot==20.8 – основная библиотека для работы с Telegram API.
+#openai==1.3.5 – для взаимодействия с OpenAI API (GPT и Whisper).
+#gtts==2.3.2 – для генерации голосовых сообщений (Google Text-to-Speech).
+#pydub==0.25.1 – для конвертации аудиофайлов .oga в .wav перед отправкой в Whisper.
+#anyio==3.7.1 – асинхронная библиотека, от которой зависит python-telegram-bot.
+#requests==2.31.0 – для работы с HTTP-запросами (например, если понадобится).
+#aiohttp==3.9.1 – для асинхронных запросов (используется в python-telegram-bot и openai).
+#python-dotenv==1.0.0 – если решишь хранить API-ключи в .env вместо кода.
